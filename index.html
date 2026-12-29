@@ -195,5 +195,20 @@
       .catch(function () {});
   })();
 </script>
+<script>
+(function(){
+  function syncOrg(){
+    var t=document.documentElement.getAttribute('data-theme')||document.documentElement.dataset.theme||'light';
+    var v=t==='dark'?'dark':(t==='grayscale'?'mono':(t==='parchment'?'parchment':'light'));
+    var s='./assets/org/shriradhakrishnasharnam-informatics-logo-'+v+'.svg?v=5';
+    document.querySelectorAll('img[src*="shriradhakrishnasharnam-informatics-logo"]').forEach(function(el){
+      if(el.getAttribute('src')!==s)el.setAttribute('src',s);
+      el.style.background='transparent';el.style.border='none';el.style.borderRadius='50%';
+    });
+  }
+  document.addEventListener('DOMContentLoaded',syncOrg);
+  new MutationObserver(syncOrg).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
 </body>
 </html>
