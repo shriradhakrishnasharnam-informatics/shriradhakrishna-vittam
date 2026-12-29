@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -74,7 +74,7 @@ window.SVCrypto = (() => {
       enc.encode(plaintext)
     );
     return {
-      format: 'shri-vittam-encrypted',
+      format: 'shriradhakrishna-vittam-encrypted',
       version: 1,
       kdf: 'PBKDF2-SHA256',
       cipher: 'AES-256-GCM',
@@ -90,7 +90,7 @@ window.SVCrypto = (() => {
     if (!hasWebCrypto()) {
       throw new Error('Web Crypto API is unavailable in this browser context.');
     }
-    if (!envelope || envelope.format !== 'shri-vittam-encrypted' || !envelope.salt || !envelope.iv || !envelope.ciphertext) {
+    if (!envelope || envelope.format !== 'shriradhakrishna-vittam-encrypted' || !envelope.salt || !envelope.iv || !envelope.ciphertext) {
       throw new Error('Invalid encrypted backup envelope.');
     }
     const salt = base64ToBytes(envelope.salt);

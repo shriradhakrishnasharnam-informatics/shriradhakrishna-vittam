@@ -1,23 +1,19 @@
-<p align="center">
-  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
-</p>
-
-# Shri Vittam | श्री वित्तम्
+# Shriradhakrishna Vittam | श्रीराधाकृष्ण वित्तम्
 
 **100% Offline-First, Trilingual Personal Finance, Portfolio & Family Wealth Legacy PWA**
 
-[![Live Application](https://img.shields.io/badge/Live_App-GitHub_Pages-B84315?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shri-vittam/)
+[![Live Application](https://img.shields.io/badge/Live_App-GitHub_Pages-B84315?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-vittam/)
 [![License: GNU AGPLv3](https://img.shields.io/badge/License-GNU_AGPLv3-1F3552?style=for-the-badge)](./LICENSE)
 [![Architecture: Offline First](https://img.shields.io/badge/PWA-100%25_Offline-0E6B4D?style=for-the-badge)](#privacy--zero-server-pledge)
 [![Languages](https://img.shields.io/badge/UI-हिन्दी_%7C_English_%7C_संस्कृतम्-8A6112?style=for-the-badge)](#trilingual-interface)
 
-**Live Application:** <https://shriradhakrishnasharnam-informatics.github.io/shri-vittam/>
+**Live Application:** <https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-vittam/>
 
 ---
 
 ## Executive Overview
 
-**Shri Vittam** is an open-source, zero-backend, offline-first Progressive Web App built for disciplined Indian personal finance, multi-asset portfolio accounting, and orderly family wealth transmission. It operates completely inside your browser using local **IndexedDB (`SRK_Vittam_DB`)** — with zero ads, zero trackers, zero login walls, and zero cloud transmission of financial data.
+**Shriradhakrishna Vittam** is an open-source, zero-backend, offline-first Progressive Web App built for disciplined Indian personal finance, multi-asset portfolio accounting, and orderly family wealth transmission. It operates completely inside your browser using local **IndexedDB (`SRK_Vittam_DB`)** — with zero ads, zero trackers, zero login walls, and zero cloud transmission of financial data.
 
 ---
 
@@ -67,8 +63,8 @@ Every label, heading, button, tab, chart legend, date, weekday, calculator, and 
 No build step or package manager is required:
 
 ```bash
-git clone https://github.com/Shriradhakrishnasharnam-Informatics/shri-vittam.git
-cd shri-vittam
+git clone https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-vittam.git
+cd shriradhakrishna-vittam
 python3 -m http.server 8000
 ```
 
@@ -82,7 +78,7 @@ Open `http://localhost:8000` in any modern browser. To install as an offline PWA
 - **Trademark & Commercial Dual-Licensing Notice:** AGPLv3 Section 7(e) brand reservations — see [`NOTICE.md`](./NOTICE.md) and [`NOTICE`](./NOTICE).
 - **Contributor License Agreement (CLA):** All contributions are governed by [`CLA.md`](https://github.com/Shriradhakrishnasharnam-Informatics/.github).
 
-**Disclaimer:** Shri Vittam is an independent personal record-keeping and educational calculation utility. It does not constitute regulated financial, investment, legal, or tax advice. Always maintain offline backups of your records.
+**Disclaimer:** Shriradhakrishna Vittam is an independent personal record-keeping and educational calculation utility. It does not constitute regulated financial, investment, legal, or tax advice. Always maintain offline backups of your records.
 
 ---
 
@@ -90,3 +86,12 @@ Open `http://localhost:8000` in any modern browser. To install as an offline PWA
 - श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम
 - श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः
 - Official Portal: <https://shriradhakrishnasharnam-informatics.github.io/>
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
+  <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
+  <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
+</div>

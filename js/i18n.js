@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -26,7 +26,7 @@ window.SVI18n = (() => {
 
   const DICT = {
     en: {
-      appTitle: 'Shri Vittam',
+      appTitle: 'Shriradhakrishna Vittam',
       appSubtitle: 'Personal Finance & Family Wealth Legacy',
       skipLink: 'Skip to main content',
       menuToggle: 'Toggle navigation menu',
@@ -43,7 +43,7 @@ window.SVI18n = (() => {
       footerOfflineNote: '100% offline-first • Zero ads • Zero trackers • Local IndexedDB only',
 
       securityTitle: 'Security Notice:',
-      securityBody: 'NEVER enter ATM PINs, UPI PINs, OTPs, CVVs, or full banking passwords anywhere in Shri Vittam. Store only recovery clues and account reference notes.',
+      securityBody: 'NEVER enter ATM PINs, UPI PINs, OTPs, CVVs, or full banking passwords anywhere in Shriradhakrishna Vittam. Store only recovery clues and account reference notes.',
       dismiss: 'Dismiss',
       pinWarning: 'Warning: This text looks like a plain numeric PIN or OTP! Replace it with a safe memory clue instead.',
       idLast4Warning: 'Store only the last 4 digits of Government IDs — never the full number.',
@@ -82,7 +82,7 @@ window.SVI18n = (() => {
       dashTitle: 'Master Net Worth Dashboard',
       dashSubtitle: 'Live consolidated picture of all 8 asset classes, liabilities, and monthly cashflow health.',
       welcomeTitle: 'Welcome to your private offline vault',
-      welcomeBody: 'Shri Vittam starts completely blank — no personal identity data, no ads, no cloud. Load sample demo data to explore charts, or start entering your own records.',
+      welcomeBody: 'Shriradhakrishna Vittam starts completely blank — no personal identity data, no ads, no cloud. Load sample demo data to explore charts, or start entering your own records.',
       demoBannerTitle: 'Demo Data Active:',
       demoBannerBody: 'You are viewing sample figures. Click "Clear All Data" before entering real family records.',
       loadDemo: 'Load Demo Data',
@@ -463,7 +463,7 @@ window.SVI18n = (() => {
       usdRateQuick: 'Default USD → INR Rate',
 
       // Modals
-      unlockTitle: 'Unlock Shri Vittam Vault',
+      unlockTitle: 'Unlock Shriradhakrishna Vittam Vault',
       unlockSub: 'Enter your local passphrase to open your financial records.',
       unlockBtn: 'Unlock Vault',
       enterPassphrase: 'Enter Passphrase',
@@ -486,7 +486,7 @@ window.SVI18n = (() => {
     },
 
     hi: {
-      appTitle: 'श्री वित्तम्',
+      appTitle: 'श्रीराधाकृष्ण वित्तम्',
       appSubtitle: 'व्यक्तिगत वित्त एवं पारिवारिक संपदा विरासत',
       skipLink: 'मुख्य सामग्री पर जाएँ',
       menuToggle: 'नेविगेशन मेन्यू बदलें',
@@ -503,7 +503,7 @@ window.SVI18n = (() => {
       footerOfflineNote: '100% ऑफ़लाइन-प्रथम • शून्य विज्ञापन • शून्य ट्रैकर • केवल स्थानीय IndexedDB',
 
       securityTitle: 'सुरक्षा चेतावनी:',
-      securityBody: 'श्री वित्तम् में कभी भी ATM PIN, UPI PIN, OTP, CVV या पूर्ण बैंकिंग पासवर्ड दर्ज न करें। केवल स्मृति संकेत (clues) व खाता संदर्भ लिखें।',
+      securityBody: 'श्रीराधाकृष्ण वित्तम् में कभी भी ATM PIN, UPI PIN, OTP, CVV या पूर्ण बैंकिंग पासवर्ड दर्ज न करें। केवल स्मृति संकेत (clues) व खाता संदर्भ लिखें।',
       dismiss: 'हटाएँ',
       pinWarning: 'चेतावनी: यह प्रविष्टि सादे अंकों वाला PIN या OTP प्रतीत होती है! इसके स्थान पर केवल सुरक्षित स्मृति संकेत लिखें।',
       idLast4Warning: 'सरकारी पहचान पत्र के केवल अंतिम 4 अंक दर्ज करें — पूरा नंबर कभी नहीं।',
@@ -538,7 +538,7 @@ window.SVI18n = (() => {
       dashTitle: 'मास्टर नेट वर्थ डैशबोर्ड',
       dashSubtitle: 'सभी 8 संपत्ति वर्गों, देनदारियों एवं मासिक बचत स्वास्थ्य का सजीव समेकित चित्र।',
       welcomeTitle: 'आपके निजी ऑफ़लाइन वॉल्ट में स्वागत है',
-      welcomeBody: 'श्री वित्तम् पूरी तरह रिक्त शुरू होता है — न कोई निजी पहचान डेटा, न विज्ञापन, न क्लाउड। चार्ट परखने हेतु डेमो डेटा लोड करें या अपने खाते दर्ज करें।',
+      welcomeBody: 'श्रीराधाकृष्ण वित्तम् पूरी तरह रिक्त शुरू होता है — न कोई निजी पहचान डेटा, न विज्ञापन, न क्लाउड। चार्ट परखने हेतु डेमो डेटा लोड करें या अपने खाते दर्ज करें।',
       demoBannerTitle: 'डेमो डेटा सक्रिय:',
       demoBannerBody: 'आप नमूना आँकड़े देख रहे हैं। वास्तविक पारिवारिक रिकॉर्ड दर्ज करने से पहले "सभी डेटा साफ़ करें" दबाएँ।',
       loadDemo: 'डेमो डेटा लोड करें',
@@ -909,7 +909,7 @@ window.SVI18n = (() => {
       swPending: 'प्रतीक्षारत / स्थानीय फ़ाइल',
       usdRateQuick: 'डिफ़ॉल्ट USD → INR दर',
 
-      unlockTitle: 'श्री वित्तम् वॉल्ट खोलें',
+      unlockTitle: 'श्रीराधाकृष्ण वित्तम् वॉल्ट खोलें',
       unlockSub: 'अपने वित्तीय अभिलेख खोलने हेतु स्थानीय पासफ़्रेज़ दर्ज करें।',
       unlockBtn: 'वॉल्ट खोलें',
       enterPassphrase: 'पासफ़्रेज़ दर्ज करें',
@@ -932,7 +932,7 @@ window.SVI18n = (() => {
     },
 
     sa: {
-      appTitle: 'श्री वित्तम्',
+      appTitle: 'श्रीराधाकृष्ण वित्तम्',
       appSubtitle: 'वैयक्तिकवित्तं पारिवारिकसम्पद्विरासत् च',
       skipLink: 'मुख्यसामग्रीं प्रति गच्छतु',
       menuToggle: 'सञ्चरणसूचीं परिवर्तयतु',
@@ -949,7 +949,7 @@ window.SVI18n = (() => {
       footerOfflineNote: '१००% ऑफ़लाइन-प्रथमम् • शून्यविज्ञापनम् • शून्यअनुसन्धानम् • स्थानीयः IndexedDB एव',
 
       securityTitle: 'सुरक्षासूचना:',
-      securityBody: 'श्री वित्तम् मध्ये कदापि ATM PIN, UPI PIN, OTP, CVV अथवा पूर्णबैंककूटशब्दं मा लिखतु। केवलं स्मृतिसङ्केतान् खातासन्दर्भान् च लिखतु।',
+      securityBody: 'श्रीराधाकृष्ण वित्तम् मध्ये कदापि ATM PIN, UPI PIN, OTP, CVV अथवा पूर्णबैंककूटशब्दं मा लिखतु। केवलं स्मृतिसङ्केतान् खातासन्दर्भान् च लिखतु।',
       dismiss: 'अपनयतु',
       pinWarning: 'सावधानम्: एषः पाठः साधारणः अङ्कात्मकः PIN वा OTP वा भाति! अस्य स्थाने सुरक्षितं स्मृतिसङ्केतं लिखतु।',
       idLast4Warning: 'सर्वकारीयपरिचयपत्रस्य केवलम् अन्तिमचत्वारः अङ्काः लेख्याः — कदापि पूर्णा सङ्ख्या न।',
@@ -984,7 +984,7 @@ window.SVI18n = (() => {
       dashTitle: 'मुख्यं नेटवर्थ-फलकम्',
       dashSubtitle: 'अष्टसम्पत्तिवर्गाणां दायित्वानां मासिकसञ्चयस्य च समेकितं सजीवचित्रम्।',
       welcomeTitle: 'भवतः निजीये ऑफ़लाइन-कोशे स्वागतम्',
-      welcomeBody: 'श्री वित्तम् सर्वथा रिक्तम् आरभते — न वैयक्तिकपरिचयदत्तांशः, न विज्ञापनं, न मेघः। दर्शनाय नमूनादत्तांशम् आनयतु अथवा स्वकीयान् अभिलेखान् लिखतु।',
+      welcomeBody: 'श्रीराधाकृष्ण वित्तम् सर्वथा रिक्तम् आरभते — न वैयक्तिकपरिचयदत्तांशः, न विज्ञापनं, न मेघः। दर्शनाय नमूनादत्तांशम् आनयतु अथवा स्वकीयान् अभिलेखान् लिखतु।',
       demoBannerTitle: 'नमूनादत्तांशः सक्रियः:',
       demoBannerBody: 'भवान् नमूनासङ्ख्याः पश्यति। वास्तविककौटुम्बिकलेखात् पूर्वं "सर्वदत्तांशं मार्जयतु" नुदतु।',
       loadDemo: 'नमूनादत्तांशम् आनयतु',
@@ -1355,7 +1355,7 @@ window.SVI18n = (() => {
       swPending: 'प्रतीक्षमाणः / स्थानीयसञ्चिका',
       usdRateQuick: 'मूलभूतः USD → INR दरः',
 
-      unlockTitle: 'श्री वित्तम् कोशम् उद्घाटयतु',
+      unlockTitle: 'श्रीराधाकृष्ण वित्तम् कोशम् उद्घाटयतु',
       unlockSub: 'वित्तीयलेखानाम् उद्घाटनाय स्थानीयः कूटशब्दः लिख्यताम्।',
       unlockBtn: 'कोशम् उद्घाटयतु',
       enterPassphrase: 'कूटशब्दं लिखतु',

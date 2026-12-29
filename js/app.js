@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -281,7 +281,7 @@
   function exportPlainJSON() {
     app.state.meta.lastBackupAt = new Date().toISOString();
     saveState(app.state);
-    const fname = `shri-vittam-backup-${todayISO()}.json`;
+    const fname = `shriradhakrishna-vittam-backup-${todayISO()}.json`;
     downloadFile(fname, JSON.stringify(app.state, null, 2), 'application/json;charset=utf-8');
     showToast(`${fname}`, 'success');
     if (app.activeTab === 'dossier') renderView();
@@ -298,7 +298,7 @@
       toNum(tx.amount).toFixed(2),
       tx.notes || ''
     ]);
-    downloadCSV(`shri-vittam-transactions-${todayISO()}.csv`, headers, rows);
+    downloadCSV(`shriradhakrishna-vittam-transactions-${todayISO()}.csv`, headers, rows);
     showToast('CSV exported.', 'success');
   }
 
@@ -321,7 +321,7 @@
     app.state.physicalAssets.forEach((p) => rows.push(['Physical/Custom', p.name, p.notes, '', '', toNum(p.value).toFixed(2), p.category]));
     app.state.liabilities.forEach((l) => rows.push(['Liability', l.lender, l.type, '', '', (-toNum(l.balance)).toFixed(2), `EMI ${l.emi}`]));
 
-    downloadCSV(`shri-vittam-holdings-${todayISO()}.csv`, headers, rows);
+    downloadCSV(`shriradhakrishna-vittam-holdings-${todayISO()}.csv`, headers, rows);
     showToast('CSV exported.', 'success');
   }
 
@@ -770,7 +770,7 @@
           app.state.meta.lastBackupAt = new Date().toISOString();
           saveState(app.state);
           const env = await window.SVCrypto.encryptString(JSON.stringify(app.state), p1);
-          const fname = `shri-vittam-backup-${todayISO()}.vittam.json`;
+          const fname = `shriradhakrishna-vittam-backup-${todayISO()}.vittam.json`;
           downloadFile(fname, JSON.stringify(env, null, 2), 'application/json;charset=utf-8');
           closeModal('passphrase-modal');
           renderView();
@@ -818,7 +818,7 @@
       try {
         const text = await file.text();
         const parsed = JSON.parse(text);
-        if (parsed && parsed.format === 'shri-vittam-encrypted') {
+        if (parsed && parsed.format === 'shriradhakrishna-vittam-encrypted') {
           app.pendingImportEnvelope = parsed;
           openPassphraseModal('dec-import');
         } else if (parsed && typeof parsed === 'object') {

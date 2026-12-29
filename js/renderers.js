@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -1714,7 +1714,7 @@ window.SVRenderers = (() => {
     return `
       <div class="pd-header">
         <div class="pd-brand">
-          <img src="./favicon.svg" alt="Shri Vittam"/>
+          <img src="./favicon.svg" alt="Shriradhakrishna Vittam"/>
           <div>
             <h1>${escapeHtml(t('appTitle', lang))} — Family Wealth Legacy Dossier</h1>
             <p>${escapeHtml(t('appSubtitle', lang))}</p>
@@ -1784,7 +1784,7 @@ window.SVRenderers = (() => {
       </div>
 
       <div class="pd-footer">
-        <div>${escapeHtml(t('footerAttr', lang))} • ${escapeHtml(t('footerSource', lang))}: https://github.com/Shriradhakrishnasharnam-Informatics/shri-vittam</div>
+        <div>${escapeHtml(t('footerAttr', lang))} • ${escapeHtml(t('footerSource', lang))}: https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-vittam</div>
         <div>A Shriradhakrishnasharnam Informatics Initiative • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</div>
       </div>
     `;
