@@ -11,12 +11,17 @@
    Uses strictly relative paths (./) for GitHub Pages subpath compatibility.
    ========================================================================== */
 
-const CACHE_NAME = 'shriradhakrishna-vittam-v1.0.0';
+const CACHE_NAME = 'shriradhakrishna-vittam-v1.1.0-portalicons';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './favicon.svg',
+  './assets/icons/icon-512.png',
+  './assets/icons/icon-192.png',
+  './assets/icons/apple-touch-icon.png',
+  './assets/icons/shriradhakrishna-vittam-logo.svg',
+  './assets/icons/shriradhakrishna-vittam-icon.svg',
   './css/styles.css',
   './css/print.css',
   './js/i18n.js',

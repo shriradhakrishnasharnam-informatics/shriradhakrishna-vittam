@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/icons/shriradhakrishna-vittam-logo.svg" width="144" height="144" alt="Shriradhakrishna Vittam" />
+</p>
+
 # Shriradhakrishna Vittam | श्रीराधाकृष्ण वित्तम्
 
 **100% Offline-First, Trilingual Personal Finance, Portfolio & Family Wealth Legacy PWA**
@@ -90,7 +94,7 @@ Open `http://localhost:8000` in any modern browser. To install as an offline PWA
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <img src="./assets/org/shriradhakrishnasharnam-informatics-logo.svg" width="56" height="56" alt="Shriradhakrishnasharnam Informatics" />
   <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
   <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
   <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>

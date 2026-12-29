@@ -1,16 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Shriradhakrishna Vittam">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="shriradhakrishna-vittam">
+<!--
+  Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
+  Copyright (C) 2026 Shriradhakrishnasharnam Informatics
+  Founder: B. R. Shriradhakrishnasharnam
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF8F00"/>
-      <stop offset="52%" stop-color="#D84315"/>
-      <stop offset="100%" stop-color="#880E4F"/>
+    <linearGradient id="badge-bg-shriradhakrishna-vittam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C5A08"/>
+      <stop offset="100%" stop-color="#8C5A08"/>
     </linearGradient>
-    <radialGradient id="sheen" cx="30%" cy="22%" r="65%">
+    <radialGradient id="badge-glow-shriradhakrishna-vittam" cx="30%" cy="22%" r="72%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="4" y="4" width="120" height="120" rx="28" ry="28" fill="url(#bgGrad)" stroke="#FFD54F" stroke-width="5"/>
-  <rect x="11" y="11" width="106" height="106" rx="22" ry="22" fill="url(#sheen)" stroke="#FFD54F" stroke-opacity="0.38" stroke-width="1.5"/>
-  <text x="64" y="84" text-anchor="middle" font-family="'Noto Serif Devanagari', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Mangal', serif" font-size="66" font-weight="700" fill="#FFF8E1" letter-spacing="0">श्री</text>
+  <rect x="16" y="16" width="480" height="480" rx="116" fill="url(#badge-bg-shriradhakrishna-vittam)" stroke="#FFD54F" stroke-opacity="0.55" stroke-width="6"/>
+  <rect x="16" y="16" width="480" height="480" rx="116" fill="url(#badge-glow-shriradhakrishna-vittam)"/>
+  <g id="portal-card-icon" transform="translate(112.00,112.00) scale(12.0000)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="6" width="20" height="12" rx="2"/>
+    <circle cx="12" cy="12" r="2.5"/>
+    <path d="M6 12h.01M18 12h.01"/>
+  </g>
 </svg>
