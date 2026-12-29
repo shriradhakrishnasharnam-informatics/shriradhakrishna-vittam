@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
+</p>
+
 # Shri Vittam | श्री वित्तम्
 
 **100% Offline-First, Trilingual Personal Finance, Portfolio & Family Wealth Legacy PWA**
