@@ -11,7 +11,7 @@
    Uses strictly relative paths (./) for GitHub Pages subpath compatibility.
    ========================================================================== */
 
-const CACHE_NAME = 'shriradhakrishna-vittam-v1.2.0-20261229';
+const CACHE_NAME = 'shriradhakrishna-vittam-v1.3.0-20261230';
 const CORE_ASSETS = [
   './',
   './index.html',

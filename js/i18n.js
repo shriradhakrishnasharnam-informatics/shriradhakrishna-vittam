@@ -38,6 +38,8 @@ window.SVI18n = (() => {
       printBtn: 'Print A4 Dossier',
 
       footerAttr: 'A Shriradhakrishnasharnam Informatics Initiative',
+      connectHeading: 'Connect',
+      officialChannel: 'Official YouTube Channel',
       footerSource: 'Source Code (GNU AGPLv3)',
       footerNotice: 'Trademark & Legal Notice',
       footerOfflineNote: '100% offline-first • Zero ads • Zero trackers • Local IndexedDB only',
@@ -498,6 +500,8 @@ window.SVI18n = (() => {
       printBtn: 'A4 डोज़ियर प्रिंट',
 
       footerAttr: 'श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम',
+      connectHeading: 'जुड़ें',
+      officialChannel: 'आधिकारिक YouTube चैनल',
       footerSource: 'स्रोत कोड (GNU AGPLv3)',
       footerNotice: 'ट्रेडमार्क व विधिक सूचना',
       footerOfflineNote: '100% ऑफ़लाइन-प्रथम • शून्य विज्ञापन • शून्य ट्रैकर • केवल स्थानीय IndexedDB',
@@ -944,6 +948,8 @@ window.SVI18n = (() => {
       printBtn: 'A4 अभिलेखः मुद्रणम्',
 
       footerAttr: 'श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः',
+      connectHeading: 'सम्पर्कः',
+      officialChannel: 'आधिकारिकं YouTube-प्रसारणम्',
       footerSource: 'स्रोतसङ्केतः (GNU AGPLv3)',
       footerNotice: 'व्यापारचिह्नं विधिकसूचना च',
       footerOfflineNote: '१००% ऑफ़लाइन-प्रथमम् • शून्यविज्ञापनम् • शून्यअनुसन्धानम् • स्थानीयः IndexedDB एव',

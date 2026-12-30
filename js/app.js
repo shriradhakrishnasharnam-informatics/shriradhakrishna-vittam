@@ -198,6 +198,8 @@
     const ftSource = document.getElementById('footer-source');
     const ftNotice = document.getElementById('footer-notice');
     const ftNote = document.getElementById('footer-offline-note');
+    const chEl = document.getElementById('connect-heading'); if (chEl) chEl.textContent = t('connectHeading', app.lang);
+    const cyEl = document.getElementById('connect-yt-label'); if (cyEl) cyEl.textContent = t('officialChannel', app.lang);
     if (ftAttr) ftAttr.textContent = t('footerAttr', app.lang);
     if (ftSource) ftSource.textContent = t('footerSource', app.lang);
     if (ftNotice) ftNotice.textContent = t('footerNotice', app.lang);
