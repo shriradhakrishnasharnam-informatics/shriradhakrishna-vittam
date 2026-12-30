@@ -11,7 +11,7 @@
    Uses strictly relative paths (./) for GitHub Pages subpath compatibility.
    ========================================================================== */
 
-const CACHE_NAME = 'shriradhakrishna-vittam-v1.3.0-20261230';
+const CACHE_NAME = 'shriradhakrishna-vittam-v1.3.0-20261230-c20261230';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -55,12 +55,12 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   // Only cache same-origin app assets; never intercept external APIs
   if (url.origin !== self.location.origin) {
-    event.respondWith(fetch(req).catch(() => caches.match(req)));
+    event.respondWith(fetch(req).catch(() => caches.match(req, { ignoreSearch: true })));
     return;
   }
 
   event.respondWith(
-    caches.match(req).then((cached) => {
+    caches.match(req, { ignoreSearch: true }).then((cached) => {
       const networkFetch = fetch(req)
         .then((res) => {
           if (res && res.status === 200 && res.type === 'basic') {

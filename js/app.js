@@ -200,6 +200,8 @@
     const ftNote = document.getElementById('footer-offline-note');
     const chEl = document.getElementById('connect-heading'); if (chEl) chEl.textContent = t('connectHeading', app.lang);
     const cyEl = document.getElementById('connect-yt-label'); if (cyEl) cyEl.textContent = t('officialChannel', app.lang);
+    const clEl = document.getElementById('connect-li-label'); if (clEl) clEl.textContent = t('officialLinkedIn', app.lang);
+    const cxEl = document.getElementById('connect-x-label'); if (cxEl) cxEl.textContent = t('officialX', app.lang);
     if (ftAttr) ftAttr.textContent = t('footerAttr', app.lang);
     if (ftSource) ftSource.textContent = t('footerSource', app.lang);
     if (ftNotice) ftNotice.textContent = t('footerNotice', app.lang);

@@ -1694,6 +1694,9 @@ table.data-table td input.num-input {
 
 /* Separate Connect Section (Official YouTube Channel, LinkedIn, X) */
 .srk-connect-section {
+  box-sizing: border-box;
+  text-align: center;
+  justify-content: center;
   width: 100%;
   background: var(--bg-surface-alt);
   border-top: 1.5px solid var(--border-subtle);
